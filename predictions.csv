@@ -236,3 +236,5 @@ prediction_date,model,prediction_usd_millions,metric,confidence_note
 2026-12-04,decay_log_linear_regression,2526.3,worldwide_lifetime_total,"decay_ratio=0.9359, n=89 days"
 2026-12-05,baseline_linear_regression,913.4,domestic_lifetime_total,R^2=0.909 on 5 comparable films
 2026-12-05,decay_log_linear_regression,2525.4,worldwide_lifetime_total,"decay_ratio=0.9363, n=90 days"
+2026-12-06,baseline_linear_regression,913.4,domestic_lifetime_total,R^2=0.909 on 5 comparable films
+2026-12-06,decay_log_linear_regression,2553.5,worldwide_lifetime_total,"decay_ratio=0.9387, n=91 days"
